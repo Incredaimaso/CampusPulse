@@ -1,3 +1,3 @@
-# CampusPulse — Frontend
+# Frontend
 
-Next.js + Tailwind CSS frontend (coming soon).
+The Next.js and Tailwind app will go here. Nothing built yet.

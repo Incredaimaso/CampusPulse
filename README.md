@@ -1,44 +1,36 @@
 # CampusPulse
 
-Report campus problems, prove club attendance and recover lost items without sharing your number.
+At universities like Graphic Era, notices and complaints are spread across
+WhatsApp groups and paper forms. Deadlines slip and complaints get ignored.
+We're building one web app for students, club organizers and admins to fix that.
 
-## About
+## What it will do
 
-CampusPulse is a web app for students, club organizers, and campus admins at universities like Graphic Era (ages 18–25). Notices and complaints currently sit across WhatsApp groups and paper forms, so deadlines slip and issues get lost.
+### Black Hole (issue reports)
+We call it Black Hole for fun, because that's where most complaints seem to go.
+Here, admins get notified. You add a photo and follow the ticket until it's fixed.
+To stop spam, we'll check for duplicates, use Student ID trust points and add
+short cooldowns.
 
-## Core Features
+### Club attendance
+Scan the event's QR code (it expires and needs a password). Your attendance
+is saved and you can download a certificate.
 
-- **Black Hole:** Where complaints usually vanish. Ours notifies admins. Attach a photo and track it until it's fixed. Duplicate checks, Student ID trust points, and cooldowns limit spam.
-- **Club Attendance:** Scan a timed, password-protected QR. Keep your history and download certificates.
-- **Lost & Found:** Lost, Found, and Returned boards, optional blurring, verified pickup, and +1 Karma for QR returns.
-- **Search:** Find notices, hackathon posts, and files stored in Telegram, indexed in MongoDB.
+### Lost & Found
+Post what you lost or found, and blur the photo if you want. Pickup details show
+only after verification, so you don't have to share your phone number.
+Returning an item by QR gets you +1 Karma.
 
-## AI Integration
+### Search
+Notices, hackathon posts and files in one place.
 
-Google Gemini tags uploads, flags incomplete or duplicate tickets, and checks Lost & Found answers—chosen for structured JSON output and its free tier.
+## Built with
+Next.js and Tailwind on the front, FastAPI and MongoDB Atlas behind it.
+Files are stored in Telegram through our backend. Login uses JWT with student,
+organizer and admin roles. We'll host on Vercel and Render.
 
-## Tech Stack
+We picked Gemini to tag uploads, catch incomplete or duplicate tickets and check
+Lost & Found answers. It returns structured JSON and has a free tier.
 
-| Layer | Technology |
-| :--- | :--- |
-| **Frontend** | Next.js, Tailwind CSS |
-| **Backend** | FastAPI (Python) |
-| **Database** | MongoDB Atlas |
-| **File Storage** | Telegram Bot API (proxied via backend) |
-| **AI** | Google Gemini API |
-| **Auth** | JWT role-based auth (Student, Organizer, Admin) |
-| **Deployment** | Vercel (frontend) & Render (backend) |
-
-## Setup — coming soon
-
-Project scaffolding is complete. Local setup instructions, environment variables, and API docs will be added starting Week 2.
-
-## Project Structure
-
-```text
-CampusPulse/
-├── frontend/     # Next.js + Tailwind CSS app (coming soon)
-├── backend/      # FastAPI + MongoDB + Telegram/Gemini API service (coming soon)
-├── .gitignore
-└── README.md
-```
+## Status
+Just started. There's no working code yet; setup steps will come from week 2.
