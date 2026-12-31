@@ -23,7 +23,7 @@ export default function Card({
   children,
 }: CardProps) {
   return (
-    <article className="flex h-full flex-col rounded-3xl border border-outline bg-surface p-5 transition hover:border-primary/40">
+    <article className="flex h-full min-w-0 flex-col rounded-3xl border border-outline bg-surface p-5 transition hover:border-primary/40">
       {image ? (
         <div className="mb-4 overflow-hidden rounded-2xl border border-outline bg-tonal">
           <img

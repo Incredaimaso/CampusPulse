@@ -20,8 +20,8 @@ export default function Hero({
 }: HeroProps) {
   return (
     <section className="mx-auto max-w-6xl px-4 pt-10 pb-8 sm:px-6 sm:pt-14 sm:pb-12">
-      <div className="grid items-center gap-8 rounded-3xl border border-outline bg-accent-soft/70 p-6 sm:p-10 lg:grid-cols-12 lg:gap-12">
-        <div className="space-y-5 lg:col-span-7">
+      <div className="grid w-full min-w-0 items-center gap-8 rounded-3xl border border-outline bg-accent-soft/70 p-6 sm:p-10 lg:grid-cols-12 lg:gap-12">
+        <div className="min-w-0 space-y-5 lg:col-span-7">
           <span className="inline-flex items-center gap-2 rounded-full bg-surface px-3.5 py-1.5 text-xs font-semibold text-primary border border-outline">
             Built for Graphic Era &amp; campus life
           </span>
@@ -51,7 +51,7 @@ export default function Hero({
           </div>
         </div>
 
-        <div className="grid gap-3 sm:grid-cols-2 lg:col-span-5 lg:grid-cols-1">
+        <div className="grid min-w-0 gap-3 sm:grid-cols-2 lg:col-span-5 lg:grid-cols-1">
           <div className="flex items-center gap-3.5 rounded-2xl border border-outline bg-surface p-4">
             <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-tonal text-primary">
               <ShieldCheck className="h-5 w-5" />
