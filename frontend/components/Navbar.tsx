@@ -11,6 +11,7 @@ const navLinks = [
   { href: "/black-hole", label: "Black Hole" },
   { href: "/clubs", label: "Clubs" },
   { href: "/lost-and-found", label: "Lost & Found" },
+  { href: "/settings", label: "Settings" },
 ];
 
 export default function Navbar() {

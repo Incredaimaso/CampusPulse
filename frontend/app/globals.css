@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 :root {
+  color-scheme: light;
   --canvas: #f6f1e8;
   --surface: #fffdfa;
   --tonal: #ece4d6;
@@ -22,6 +23,7 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
+    color-scheme: dark;
     --canvas: #191613;
     --surface: #221e1a;
     --tonal: #2e2822;
@@ -60,6 +62,12 @@
 html,
 body {
   overflow-x: hidden;
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
 }
 
 body {

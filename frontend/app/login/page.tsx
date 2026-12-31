@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
@@ -17,11 +18,24 @@ export default function LoginPage() {
           </p>
 
           <div className="mt-5 grid grid-cols-3 gap-1 rounded-full bg-tonal p-1 text-center text-xs font-semibold">
-            <span className="rounded-full bg-primary py-2 text-on-primary">
+            <Link
+              href="/dashboard"
+              className="rounded-full bg-primary py-2 text-on-primary"
+            >
               Student
-            </span>
-            <span className="rounded-full py-2 text-ink-sec">Organizer</span>
-            <span className="rounded-full py-2 text-ink-sec">Admin</span>
+            </Link>
+            <Link
+              href="/organizer/events"
+              className="rounded-full py-2 text-ink-sec hover:text-ink"
+            >
+              Organizer
+            </Link>
+            <Link
+              href="/admin"
+              className="rounded-full py-2 text-ink-sec hover:text-ink"
+            >
+              Admin
+            </Link>
           </div>
 
           <div className="mt-6 space-y-4">
