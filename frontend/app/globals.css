@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #f6f1e8;
+  --surface: #fffdfa;
+  --tonal: #ece4d6;
+  --accent-soft: #eae0cf;
+  --outline: #ddd3c2;
+  --primary: #5f4634;
+  --primary-hover: #4b3628;
+  --on-primary: #fffbf5;
+  --ink: #221c16;
+  --ink-sec: #5b5046;
+  --ink-muted: #84786b;
+  --success-bg: #e4f0e7;
+  --success-fg: #1f5d3a;
+  --warn-bg: #fbf0d9;
+  --warn-fg: #8a5600;
+  --info-bg: #e5edf4;
+  --info-fg: #1e5178;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --canvas: #191613;
+    --surface: #221e1a;
+    --tonal: #2e2822;
+    --accent-soft: #3b3126;
+    --outline: #3a332b;
+    --primary: #dfc4a6;
+    --primary-hover: #ecd7be;
+    --on-primary: #1c1611;
+    --ink: #f3ede4;
+    --ink-sec: #c9bfb2;
+    --ink-muted: #988d80;
+    --success-bg: #183022;
+    --success-fg: #7fd6a1;
+    --warn-bg: #362814;
+    --warn-fg: #f4c675;
+    --info-bg: #19293a;
+    --info-fg: #8cc2ed;
+  }
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-tonal: var(--tonal);
+  --color-accent-soft: var(--accent-soft);
+  --color-outline: var(--outline);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-on-primary: var(--on-primary);
+  --color-ink: var(--ink);
+  --color-ink-sec: var(--ink-sec);
+  --color-ink-muted: var(--ink-muted);
+  --font-sans: var(--font-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+body {
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+}
